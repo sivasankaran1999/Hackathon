@@ -1,0 +1,28 @@
+# Building Diagnostic Assistant - Python dependencies
+# Python 3.10+ recommended
+
+# Core ML / Gemma 3n
+torch>=2.0.0
+transformers>=4.50.0
+accelerate>=0.20.0
+safetensors>=0.4.0
+
+# Image handling
+Pillow>=10.0.0
+
+# HuggingFace (required for gated Gemma 3n model)
+huggingface_hub>=0.20.0
+
+# LoRA adapter loading (for fine-tuned model)
+peft>=0.10.0
+
+# Optional: 4-bit quantization for low-memory edge (LOAD_IN_4BIT=1). Skip on macOS if pip install fails.
+# pip install bitsandbytes
+bitsandbytes>=0.43.0
+
+# Backend (FastAPI)
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+
+# Env
+python-dotenv>=1.0.0
